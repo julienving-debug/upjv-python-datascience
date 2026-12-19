@@ -12,11 +12,16 @@ Ce dépôt contient mes travaux dirigés du cours Python & Data Science réalis�
 
 ## Travaux dirigés
 
-| TD | Sujet | Statut |
+ | TD | Sujet | Statut |
 |----|-------|--------|
-| [TD1](td01_enonce.ipynb) | Introduction à Git | :white_check_mark: |
-| [TD2](td02_enonce.ipynb) | Introduction à GitHub | :white_check_mark: |
-| TD3 | Les bases de Python | :x: |
+| TD1 | Introduction | À vérifier |
+| TD2 | Git & GitHub | En cours |
+| TD3 | Les bases de Python | En cours |
+| TD4 | Fonctions & environnement | En cours |
+| TD5 | Pandas & visualisation | En cours |
+| TD6 | Conditions & boucles | En cours |
+| TD7 | Mini-projet | En cours |
+| TD8 | Synthèse | En cours |
 
 ## Crédits
 
